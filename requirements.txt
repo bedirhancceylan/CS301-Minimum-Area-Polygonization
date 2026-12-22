@@ -1,0 +1,3 @@
+# Versions used in the original experiment environment (Python 3.14.6).
+scipy==1.18.1
+matplotlib==3.11.2
