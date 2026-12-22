@@ -1,0 +1,37 @@
+test_against_all_orders (test_exact.ExactTests.test_against_all_orders) ... ok
+test_invalid_input (test_exact.ExactTests.test_invalid_input) ... ok
+test_known_optima (test_exact.ExactTests.test_known_optima) ... ok
+test_no_solution_guard (test_exact.ExactTests.test_no_solution_guard) ... ok
+test_collinear_repair (test_generate.GenerateTests.test_collinear_repair) ... ok
+test_invalid_parameters (test_generate.GenerateTests.test_invalid_parameters) ... ok
+test_reproducible (test_generate.GenerateTests.test_reproducible) ... ok
+test_valid_points (test_generate.GenerateTests.test_valid_points) ... ok
+test_collinear_and_touch (test_geometry.GeometryTests.test_collinear_and_touch) ... ok
+test_five_points (test_geometry.GeometryTests.test_five_points) ... ok
+test_invalid_input (test_geometry.GeometryTests.test_invalid_input) ... ok
+test_orientation (test_geometry.GeometryTests.test_orientation) ... ok
+test_segments (test_geometry.GeometryTests.test_segments) ... ok
+test_small_polygons (test_geometry.GeometryTests.test_small_polygons) ... ok
+test_solution_shape (test_geometry.GeometryTests.test_solution_shape) ... ok
+test_all_collinear (test_heuristic.HeuristicTests.test_all_collinear) ... ok
+test_best_update (test_heuristic.HeuristicTests.test_best_update) ... ok
+test_collinear_boundary (test_heuristic.HeuristicTests.test_collinear_boundary) ... ok
+test_duplicate_points (test_heuristic.HeuristicTests.test_duplicate_points) ... ok
+test_equal_area (test_heuristic.HeuristicTests.test_equal_area) ... ok
+test_equal_polar_angles (test_heuristic.HeuristicTests.test_equal_polar_angles) ... ok
+test_five_points (test_heuristic.HeuristicTests.test_five_points) ... ok
+test_invalid_collection (test_heuristic.HeuristicTests.test_invalid_collection) ... ok
+test_invalid_point_format (test_heuristic.HeuristicTests.test_invalid_point_format) ... ok
+test_non_integer_coordinates (test_heuristic.HeuristicTests.test_non_integer_coordinates) ... ok
+test_pivot_tie (test_heuristic.HeuristicTests.test_pivot_tie) ... ok
+test_random_inputs (test_heuristic.HeuristicTests.test_random_inputs) ... ok
+test_reverse_last_group (test_heuristic.HeuristicTests.test_reverse_last_group) ... ok
+test_rotations (test_heuristic.HeuristicTests.test_rotations) ... ok
+test_square (test_heuristic.HeuristicTests.test_square) ... ok
+test_too_few_points (test_heuristic.HeuristicTests.test_too_few_points) ... ok
+test_triangle (test_heuristic.HeuristicTests.test_triangle) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.131s
+
+OK
