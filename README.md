@@ -71,6 +71,31 @@ The quality experiment compares both solvers on the same 60 seeded inputs for n 
 
 **Important:** the submitted result files contain the original experiment data. Running the scripts again overwrites the corresponding files, and new runtime measurements depend on your machine and system load. To preserve the submitted data, run experiments on a separate copy of this folder or back up `Experiment_Results` first. To regenerate charts alone from the original data, run only the plotting script (preferably in a copy as well).
 
+## Experimental results
+
+The two solvers have different trade-offs. The exact solver guarantees the minimum area, while the heuristic guarantees a simple polygon and scales to much larger inputs.
+
+| Algorithm | Worst-case time (unit-cost model) | Auxiliary space | Guarantee |
+|---|---|---|---|
+| Exact search | Θ(n!) | Θ(n) | Minimum area |
+| Four-rotation heuristic | Θ(n log n) | Θ(n) | Valid simple polygon |
+
+### Running time
+
+The heuristic was measured at 12 input sizes from 16 to 32,768 points, using 940 main measurements and 360 pilot measurements. All 95% confidence intervals meet the relative half-width requirement of `b/a < 0.1`. The fitted model over the measured range is `T(n) ≈ 0.002637 n^1.1441 ms` (R² = 0.99965).
+
+![Heuristic mean running time with 95% confidence intervals](Experiment_Results/figures/performance_timing.png)
+
+![Log-log running time and fitted regression](Experiment_Results/figures/performance_loglog.png)
+
+### Solution quality
+
+Across 60 shared test instances (3–8 points), all heuristic solutions were valid and 37 (61.67%) were optimal. The mean area gap was 15.09%, with a maximum observed gap of 170.65%. These results describe the tested inputs; they do not establish an approximation ratio.
+
+![Mean and maximum optimality gaps by input size](Experiment_Results/figures/quality_gap.png)
+
+![Percentage of instances for which the heuristic found the optimum](Experiment_Results/figures/quality_optimal_rate.png)
+
 ## Saved experiment results
 
 | File or directory | Content |
